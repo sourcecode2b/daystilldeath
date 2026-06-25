@@ -1,0 +1,140 @@
+{
+  "mod_elements": [
+    {
+      "name": "TeddyBear",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "teddy_bear",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/daystilldeath/models/item/teddy_bear.json",
+          "src/main/java/net/mcreator/daystilldeath/item/TeddyBearItem.java"
+        ]
+      }
+    },
+    {
+      "name": "TeddyBearRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "teddy_bear_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/daystilldeath/procedures/TeddyBearRightclickedProcedure.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "voice1",
+      "files": [
+        "teddy-bloxpin-i-love-spending-time-with-you-made-with-voicemod"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "voice2",
+      "files": [
+        "teddy-bloxpin-will-you-be-my-friend-made-with-voicemod"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "voice3",
+      "files": [
+        "roblox-teddy-bloxpin-5-made-with-voicemod"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "voice4",
+      "files": [
+        "teddy-bloxpin-unused-voiceline-made-with-voicemod"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "voice5",
+      "files": [
+        "teddy-bloxpin-i-love-you-made-with-voicemod"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    }
+  ],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.daystilldeath.teddy_bear": "Teddy Bear",
+      "subtitles.voice1": "",
+      "subtitles.voice2": "",
+      "subtitles.voice3": "",
+      "subtitles.voice4": "",
+      "subtitles.voice5": ""
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/daystilldeath/init/DaystilldeathModItems.java",
+      "src/main/java/net/mcreator/daystilldeath/DaystilldeathMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/daystilldeath/init/DaystilldeathModSounds.java",
+      "src/main/resources/assets/daystilldeath/sounds.json",
+      "src/main/resources/META-INF/mods.toml"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "daystilldeath",
+    "modName": "7daystilldeath",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "modElementsPackage": "net.mcreator.daystilldeath"
+  },
+  "mcreatorVersion": 202600114619
+}

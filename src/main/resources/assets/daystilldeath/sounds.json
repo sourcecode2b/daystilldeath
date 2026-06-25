@@ -1,0 +1,42 @@
+{
+  "voice1": {
+    "sounds": [
+      {
+        "name": "daystilldeath:teddy-bloxpin-i-love-spending-time-with-you-made-with-voicemod",
+        "stream": false
+      }
+    ]
+  },
+  "voice2": {
+    "sounds": [
+      {
+        "name": "daystilldeath:teddy-bloxpin-will-you-be-my-friend-made-with-voicemod",
+        "stream": false
+      }
+    ]
+  },
+  "voice3": {
+    "sounds": [
+      {
+        "name": "daystilldeath:roblox-teddy-bloxpin-5-made-with-voicemod",
+        "stream": false
+      }
+    ]
+  },
+  "voice4": {
+    "sounds": [
+      {
+        "name": "daystilldeath:teddy-bloxpin-unused-voiceline-made-with-voicemod",
+        "stream": false
+      }
+    ]
+  },
+  "voice5": {
+    "sounds": [
+      {
+        "name": "daystilldeath:teddy-bloxpin-i-love-you-made-with-voicemod",
+        "stream": false
+      }
+    ]
+  }
+}
